@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">byegrim | Personal technical portfolio</title>
+  <desc id="desc">A charcoal banner with a crimson accent, precise linework and the byegrim wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#191D24"/><stop offset="1" stop-color="#0D1015"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#353C46" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="258" rx="12"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="258" rx="12" fill="url(#bg)" stroke="#383E48" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <path d="M792 0H1200V260H680Z" fill="#12161C"/>
+    <path d="M815 0H1200V260H703Z" fill="url(#grid)"/>
+    <path d="M806 0L694 260" fill="none" stroke="#333B46" stroke-width="1.5"/>
+    <path d="M833 0L721 260" fill="none" stroke="#C8102E" stroke-width="4" opacity="0.85"/>
+    <path d="M1183 0H1200L1087 260H1070Z" fill="#C8102E" opacity="0.10"/>
+    <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M889 73H972L1000 101H1095M889 187H972L1000 159H1095M959 130H1124" stroke="#5A6471" stroke-width="2"/>
+      <path d="M889 73V187M1095 101V159M1000 101V159" stroke="#363E48" stroke-width="1.5"/>
+      <path d="M889 73H924M1070 159H1095M959 130H1000" stroke="#E1334E" stroke-width="3"/>
+      <rect x="881" y="65" width="16" height="16" fill="#171B21" stroke="#E1334E" stroke-width="2"/>
+      <rect x="992" y="122" width="16" height="16" fill="#171B21" stroke="#E1334E" stroke-width="2"/>
+      <rect x="1088" y="94" width="14" height="14" fill="#171B21" stroke="#7A8594" stroke-width="2"/>
+      <rect x="882" y="180" width="14" height="14" fill="#171B21" stroke="#7A8594" stroke-width="2"/>
+      <rect x="1088" y="152" width="14" height="14" fill="#171B21" stroke="#E1334E" stroke-width="2"/>
+      <circle cx="1124" cy="130" r="4" fill="#9CA6B3" stroke="none"/>
+    </g>
+    <rect x="0" y="0" width="8" height="260" fill="#C8102E"/>
+    <rect x="52" y="39" width="28" height="3" fill="#E1334E"/>
+    <text x="92" y="48" fill="#B7C0CC" font-size="16" font-family="DejaVu Sans, Arial, sans-serif" letter-spacing="3">PERSONAL PORTFOLIO</text>
+    <text x="48" y="147" fill="#F4F6F8" font-size="100" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" letter-spacing="-4">byegrim<tspan fill="#E1334E">.</tspan></text>
+    <text x="54" y="198" fill="#CED5DE" font-size="24" font-family="DejaVu Sans, Arial, sans-serif" letter-spacing="1">Cybersecurity. Systems. Control.</text>
+    <path d="M54 221H664" stroke="#424B56" stroke-width="1"/>
+    <path d="M54 221H150" stroke="#E1334E" stroke-width="2"/>
+  </g>
+</svg>
